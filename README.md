@@ -1,8 +1,39 @@
 # Canon
 
-Agent-ready data layer. Canon ingests messy company data (CRM, Slack/Teams/WhatsApp, Drive, PDFs), resolves
+**Know what your AI agent will get wrong about your customers, before it does.**
+
+Canon is an agent-ready data layer. It ingests messy company data (CRM, Slack/Teams/WhatsApp, Drive, PDFs), resolves
 duplicate entities into golden records with lineage, scores facts by freshness and authority,
 and exposes them through a permission-aware MCP server.
+
+## For buyers
+
+**Who it's for:** teams connecting AI agents to their CRM, team chat and contracts, who need the agent to give the
+current answer and never show a person text they are not allowed to see.
+
+**What you can buy**
+
+| Offer | What you get | Indicative price |
+|---|---|---|
+| **MCP Readiness Audit** (10 working days) | A ranked fix list for your CRM, a permission map, and a before/after test of an AI model on 30–50 of your own questions. Runs inside your network. Scope: [`docs/AUDIT_SCOPE.md`](docs/AUDIT_SCOPE.md) | $5–7k core, $10–15k extended |
+| **Canon licence** | Canon as a permission-aware MCP data layer for your agents, deployed as a container in your environment ([`docs/DEPLOY.md`](docs/DEPLOY.md)) | Annual licence, quoted per deployment |
+
+**Why it is different** (all numbers and how to rerun them: [`docs/sales/PROOF.md`](docs/sales/PROOF.md)):
+
+- **0% permission leaks** over 4,400 answers for 110 callers, where retrieval over the raw export leaked in 87%.
+- **Every fact is cited** to a contract page and line, a chat message or a CRM row, with a confidence score.
+- **3x less text** for the model to read than a retrieval baseline, so each question costs less.
+- **Reads French, Arabic and English**, including scanned contracts.
+
+Most results so far are on synthetic data and are labelled as such. Every number is measured again on your data.
+
+**Get in touch:** [request a 30-minute fit call](https://github.com/eliem08/canon/issues/new?title=Canon%20fit%20call&labels=sales).
+Sales material: [`docs/sales/`](docs/sales) (one-pager, demo script, outreach in English and French).
+
+**Licence:** proprietary. You may evaluate Canon on synthetic or test data for 30 days. Any other use needs a written
+agreement. See [LICENSE](LICENSE).
+
+## For developers
 
 See [`docs/PLAN.md`](docs/PLAN.md) for the architecture and milestones and
 [`docs/DECISIONS.md`](docs/DECISIONS.md) for recorded design choices.

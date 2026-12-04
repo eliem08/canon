@@ -3,7 +3,8 @@ name = "canon"
 version = "0.1.0"
 description = "Agent-ready data layer: ingest, resolve, score and serve company facts."
 readme = "README.md"
-requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
 dependencies = [
     "mcp>=2.3",
     "pillow>=10",
