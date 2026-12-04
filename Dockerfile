@@ -28,7 +28,7 @@ RUN pip install --no-cache-dir --break-system-packages uv==0.11.32
 WORKDIR /app
 
 # dependencies first (cached layer), then the project itself
-COPY pyproject.toml uv.lock README.md ./
+COPY pyproject.toml uv.lock README.md LICENSE ./
 RUN uv sync --locked --no-dev --no-install-project
 COPY canon ./canon
 RUN uv sync --locked --no-dev
